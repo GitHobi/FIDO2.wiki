@@ -1,6 +1,4 @@
-## compressed OTA
-
-Data flow
+## Data flow
 
 ### CTAPHID_INIT (0x06) 
 
